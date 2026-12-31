@@ -92,7 +92,6 @@ ok(saved2.settings!.name === 'Cafe' && saved2.orders === base2.orders && saved2.
 let denied = false; try { rs.saveReceipt(base2, { id: 'c', role: 'cashier' } as never, rs.receiptFields(undefined)); } catch { denied = true; }
 ok(denied && rs.tableCode('2') === 'T-02', 'receipt role and table code');
 console.log('receipt checks passed');
-import { findByPin } from './src/services/pin';
 (async () => {
   const boss3 = { id: 'o', role: 'owner', active: true, name: 'o' } as never;
   // a backup cannot rewrite or remove an entry that is already on the device
@@ -114,10 +113,5 @@ import { findByPin } from './src/services/pin';
   const big = { ...sampleState(), payments: [], orders: Array.from({ length: 5000 }, (_, i) => ({ ...one, id: `o${i}`, status: 'paid' as const })) };
   const t0 = performance.now(), back = o.parseBackup(o.backup(big)), ms = Math.round(performance.now() - t0);
   ok(back.orders.length === 5000 && ms < 3000, 'backup size and time');
-  const real = await st.preparePin([], '730518');
-  const staff3 = [{ ...(boss3 as object), ...real }] as never;
-  for (let i = 0; i < 5; i++) await findByPin(staff3, '000001');
-  let locked = false; try { await findByPin(staff3, '730518'); } catch { locked = true; }
-  ok(locked, 'pin lockout');
   console.log(`hardening checks passed (5000-order round trip ${ms} ms)`);
 })().catch(e => { console.error(e); process.exit(1); });

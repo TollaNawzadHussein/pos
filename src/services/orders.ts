@@ -1,7 +1,7 @@
-import { isBoss } from '../domain/types';
-import type { Vault } from './vault';
-import type { AuditEntry, DiningTable, Category, Expense, MenuItem, Modifier, Order, OrderItem, Payment, Shift, Staff } from '../domain/types';
-import { lineTotal, totals } from '../domain/pricing';
+import { isBoss } from '../domain/types.js';
+import type { Vault } from './vault.js';
+import type { AuditEntry, DiningTable, Category, Expense, MenuItem, Modifier, Order, OrderItem, Payment, Shift, Staff } from '../domain/types.js';
+import { lineTotal, totals } from '../domain/pricing.js';
 
 export interface State { orders: Order[]; payments: Payment[]; audit: AuditEntry[]
   shifts: Shift[]; expenses: Expense[]; menu: MenuItem[]; categories: Category[]

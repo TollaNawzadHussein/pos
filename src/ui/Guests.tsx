@@ -4,6 +4,7 @@ import { modifiers } from '../db/seed';
 import type { Lang } from '../domain/types';
 import type { State } from '../services/orders';
 import { tickets } from '../services/output';
+import { deviceId } from '../services/auth';
 import { BRAND } from './Branding';
 import { approve, dismiss, Req } from '../services/qr';
 
@@ -13,7 +14,8 @@ function beep() {
 }
 
 /** Publishes menu and table codes to the local server and polls guest requests. */
-export function useGuests(state: State, drawerOpen: boolean, onStages: (s: Req[]) => void) {
+export function useGuests(state: State, drawerOpen: boolean, onStages: (s: Req[]) => void, enabled: boolean, onDenied: () => void) {
+  const denied = useRef(onDenied); denied.current = onDenied;
   const fast = useRef(drawerOpen), apply = useRef(onStages);
   fast.current = drawerOpen; apply.current = onStages;
   const [queue, setQueue] = useState<Req[]>([]), [url, setUrl] = useState(''), [up, setUp] = useState(false), [pending, setPending] = useState<number>();
@@ -25,13 +27,15 @@ export function useGuests(state: State, drawerOpen: boolean, onStages: (s: Req[]
     const mirrorKey = `cafe-mirrored:${latest.current.venueId}`;
     const mirrored = new Set<string>(JSON.parse(localStorage.getItem(mirrorKey) ?? '[]'));
     const call = async (path: string, body: string) => {
-      const res = await fetch(`/api/staff/${path}`, { method: 'POST', headers: { 'x-pos': '1', 'x-staff-key': localStorage.getItem('cafe-staff-key') ?? '' }, body });
+      const res = await fetch(`/api/staff/${path}`, { method: 'POST', headers: { 'x-pos': '1', 'x-device': deviceId() }, body });
+      // session ended or another browser became the cashier
+      if (res.status === 401 || res.status === 409) denied.current();
       if (!res.ok) throw new Error(path);
       return res.json();
     };
     const sync = async () => {
       clearTimeout(timer);
-      if (busy || stopped || !location.protocol.startsWith('http') || document.hidden) return;
+      if (!enabled || busy || stopped || !location.protocol.startsWith('http') || document.hidden) return;
       busy = true;
       const s = latest.current;
       try {
@@ -60,7 +64,7 @@ export function useGuests(state: State, drawerOpen: boolean, onStages: (s: Req[]
     };
     document.addEventListener('visibilitychange', sync);
     sync(); return () => { stopped = true; clearTimeout(timer); document.removeEventListener('visibilitychange', sync); };
-  }, []);
+  }, [enabled]);
   return { queue: queue.filter(q => !state.handled?.includes(q.id) && state.qrTokens?.[q.tableId] === q.token), url, up, pending };
 }
 

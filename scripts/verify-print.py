@@ -15,8 +15,7 @@ with sync_playwright() as p:
     pg = p.chromium.launch().new_page(viewport={'width': 1200, 'height': 1000})
     pg.goto('http://localhost:8080')
     pg.get_by_placeholder('ناو').fill('Test Owner'); pg.get_by_placeholder('PIN', exact=True).fill('804213'); pg.get_by_placeholder('PIN دووبارە').fill('804213')
-    pg.get_by_role('button', name='پاشەکەوت').click(); pg.wait_for_selector('text=PIN بنووسە')
-    for d in '804213': pg.get_by_role('button', name=d, exact=True).click()
+    pg.get_by_role('button', name='پاشەکەوت').click()
     pg.wait_for_selector('.table-card')
     for lang, (nav, title, template, save, preview) in L.items():
         pg.get_by_role('button', name=nav, exact=True).click()

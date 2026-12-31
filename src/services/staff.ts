@@ -1,6 +1,6 @@
-import { hashPin } from '../db/seed';
-import { isBoss, Role, Staff } from '../domain/types';
-import { State, uid } from './orders';
+import { hashPin } from '../db/seed.js';
+import { isBoss, Role, Staff } from '../domain/types.js';
+import { State, uid } from './orders.js';
 
 const log = (s: State, staffId: string, action: string): State =>
   ({ ...s, audit: [...s.audit, { id: uid(), at: new Date().toISOString(), staffId, action }] });

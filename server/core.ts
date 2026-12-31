@@ -1,13 +1,11 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { createHash, randomUUID, timingSafeEqual } from 'node:crypto';
+import { randomUUID } from 'node:crypto';
 import { lineTotal } from '../src/domain/pricing.js';
 import { modifiers } from '../src/db/seed.js';
-import type { Store } from './store.js';
+import { auth, AuthConfig, Fail, sameKey, sessionUser } from './auth.js';
 
-export interface Config { store: Store; isStaff(r: IncomingMessage): boolean; kdsKey?: string; staffKey?: string; kdsVenue?: string; publicUrl(r: IncomingMessage): string; ip(r: IncomingMessage): string }
-class Fail extends Error { constructor(public code: number, msg: string) { super(msg); } }
+export interface Config extends AuthConfig { publicUrl(r: IncomingMessage): string; posOrigin(r: IncomingMessage): boolean; kdsKey?: string; staffKey?: string; kdsVenue?: string }
 
-const sameKey = (a: string, b: string) => timingSafeEqual(createHash('sha256').update(a).digest(), createHash('sha256').update(b).digest());
 /** Only these fields ever reach a kitchen tablet. */
 const forKitchen = (list: any) => (Array.isArray(list) ? list : []).map((k: any) => ({ key: String(k.key), table: String(k.table), sentAt: String(k.sentAt), stage: String(k.stage),
   lines: (k.lines ?? []).map((l: any) => ({ id: String(l.id), qty: Number(l.qty), name: String(l.name), extra: String(l.extra ?? ''), voided: !!l.voided })) }));
@@ -33,7 +31,8 @@ function lines(menu: any[], input: any) {
 }
 
 export async function handle(req: IncomingMessage, res: ServerResponse, cfg: Config) {
-  const reply = (code: number, data: unknown) => {
+  const reply = (code: number, data: unknown, cookie?: string) => {
+    if (cookie) res.setHeader('set-cookie', cookie);
     res.writeHead(code, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' });
     res.end(JSON.stringify(data));
   };
@@ -42,8 +41,17 @@ export async function handle(req: IncomingMessage, res: ServerResponse, cfg: Con
     const path = rest ? `/api/${rest}` : url.pathname, { store } = cfg;
     if (req.method !== 'POST') throw new Fail(404, 'notFound');
 
+    if (path.startsWith('/api/auth/')) {
+      if (!cfg.posOrigin(req)) throw new Fail(403, 'forbidden');
+      const out = await auth(cfg, req, path.slice('/api/auth/'.length), await body(req, 5_000));
+      return reply(out.status, out.data, out.cookie);
+    }
+
     if (path.startsWith('/api/staff/')) {
-      if (!cfg.isStaff(req)) throw new Fail(403, 'forbidden');
+      // a signed-in session, on the one browser registered as the cashier
+      if (!cfg.posOrigin(req)) throw new Fail(403, 'forbidden');
+      if (!(await sessionUser(cfg, req))) throw new Fail(401, 'signIn');
+      if ((await store.get(`${cfg.venue}:device`)) !== req.headers['x-device']) throw new Fail(409, 'notCashier');
       const b = await body(req, 4_000_000);
       if (path === '/api/staff/publish') {
         await store.setSnap({ menu: b.menu, categories: b.categories, tables: b.tables, tokens: b.tokens, venueId: b.venueId, look: b.look });
@@ -102,6 +110,7 @@ export async function handle(req: IncomingMessage, res: ServerResponse, cfg: Con
     await store.push({ id: randomUUID(), kind, tableId: table, token, lines: clean, at: new Date().toISOString() } as any);
     return reply(200, { ok: true });
   } catch (e) {
-    reply(e instanceof Fail ? e.code : 500, { error: e instanceof Fail ? e.message : 'error' });
+    // anything unexpected, such as Redis being down, fails closed
+    reply(e instanceof Fail ? e.code : 503, { error: e instanceof Fail ? e.message : 'storeDown' });
   }
 }

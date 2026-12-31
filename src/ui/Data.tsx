@@ -15,8 +15,7 @@ export function DataPage({ state, me, t, run }: { state: State; me: Staff; t: (k
   const [incoming, setIn] = useState<State>(), [sure, setSure] = useState(false), [err, setErr] = useState('');
   const save = () => download(`cafe-backup-${m.localDay(new Date().toISOString())}.json`, out.backup(state), 'application/json');
   return <div className="grid gap-3">
-    <label className="panel rounded-xl p-3">{t('staffKey')} <small>{t('venueId')}: <bdi dir="ltr">{state.venueId}</bdi></small>
-      <input className="field w-full" type="password" autoComplete="off" defaultValue={localStorage.getItem('cafe-staff-key') ?? ''} onChange={e => localStorage.setItem('cafe-staff-key', e.target.value.trim())} /></label>
+    <p className="text-sm opacity-70">{t('venueId')}: <bdi dir="ltr">{state.venueId}</bdi></p>
     <div className="flex flex-wrap gap-2">
       <button className="btn bg-teal-600 text-white" onClick={() => { save(); run(x => ({ ...x, backupRev: (x.rev ?? 0) + 1 })); }}>{t('exportJson')}</button>
       <button className="btn" onClick={() => download('sales.csv', signed(out.salesCsv(state)), 'text/csv')}>{t('salesCsv')}</button>

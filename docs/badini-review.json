@@ -1736,6 +1736,62 @@
   "badini": "نەهاتیە هەڤدەمکرن"
  },
  {
+  "file": "src/ui/i18n.ts",
+  "key": "storeDown",
+  "en": "Cannot reach the account server",
+  "sorani": "پەیوەندی بە سێرڤەری هەژمارەکان نەکرا",
+  "badini": "پەیوەندی ب سێرڤەرێ هەژماران نەهاتە کرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "retry",
+  "en": "Try again",
+  "sorani": "دووبارە هەوڵبدەرەوە",
+  "badini": "دیسا هەول بدە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "alreadySetUp",
+  "en": "The owner already exists",
+  "sorani": "خاوەن پێشتر دانراوە",
+  "badini": "خودان بەری نوکە هاتیە دانان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "badSetupKey",
+  "en": "Wrong setup key",
+  "sorani": "کلیلی دانان هەڵەیە",
+  "badini": "کلیلا دانانێ خەلەتە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "signIn",
+  "en": "Please sign in again",
+  "sorani": "دووبارە بچۆ ژوورەوە",
+  "badini": "دیسا بچە ژوور"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "notCashier",
+  "en": "This is not the cashier device",
+  "sorani": "ئەمە ئامێری کاشێر نییە",
+  "badini": "ئەڤە ئامێرێ کاشێری نینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "notCashierInfo",
+  "en": "Sales records live only on the cashier device. If you move the till here, restore its backup on this device first",
+  "sorani": "تۆمارەکانی فرۆشتن تەنها لە ئامێری کاشێرن. ئەگەر ئەم ئامێرە بکەیتە کاشێر، سەرەتا باکئەپی کاشێر لێرە بگەڕێنەرەوە",
+  "badini": "تۆمارێن فرۆتنێ بتنێ ل ئامێرێ کاشێرینە. ئەگەر ڤی ئامێری بکەیە کاشێر، ل دەستپێکێ باکئەپا کاشێری لێرە بزڤڕینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "useDevice",
+  "en": "Use this device as the cashier",
+  "sorani": "بیکە ئامێری کاشێر",
+  "badini": "بکە ئامێرێ کاشێری"
+ },
+ {
   "file": "public/guest.html",
   "key": "light",
   "en": "Light",

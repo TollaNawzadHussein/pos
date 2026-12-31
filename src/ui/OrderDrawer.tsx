@@ -7,7 +7,7 @@ import type { Lang, Staff } from '../domain/types';
 import * as svc from '../services/orders';
 import { openShift } from '../services/manage';
 import { money } from './i18n';
-import { findByPin } from '../services/pin';
+import { authApi } from '../services/auth';
 
 interface Props {
   tableId: string; state: svc.State; me: Staff; staff: Staff[]; lang: Lang; t: (k: string) => string;
@@ -30,7 +30,7 @@ export function OrderDrawer({ tableId, state, me, staff, lang, t, run, onClose, 
 
   async function doVoid() {
     let boss: Staff | undefined;
-    try { boss = await findByPin(staff, mpin); } catch (e) { setMpin(''); run(() => { throw e; }); return; }
+    try { const ok = await authApi<{ id: string }>('verify', { pin: mpin }); boss = staff.find(x => x.id === ok.id); } catch (e) { setMpin(''); run(() => { throw e; }); return; }
     if (run(s => svc.voidItem(s, tableId, voiding, me.id, boss, reason))) { setVoiding(''); setReason(''); }
     setMpin('');
   }

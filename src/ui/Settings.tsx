@@ -8,13 +8,14 @@ import { addVenue, venues, switchVenue } from '../services/store';
 import { health, saveTable, wipe } from '../services/venue';
 import { Attribution } from './Branding';
 import { compress } from './image';
+import { deviceId, Session } from '../services/auth';
 import { ReceiptSettings } from './ReceiptSettings';
 import { StaffPanel } from './Staff';
 import { ACCENTS, look, PRESETS } from './theme';
 
-interface P { state: State; me: Staff; staff: Staff[]; lang: Lang; t: (k: string) => string; run: (f: (s: State) => State) => boolean; pending: string[]; print: (n: React.ReactNode) => void }
+interface P { state: State; me: Staff; staff: Staff[]; lang: Lang; t: (k: string) => string; run: (f: (s: State) => State) => boolean; pending: string[]; onSession: (s: Session) => void; print: (n: React.ReactNode) => void }
 
-export function Settings({ state, me, staff, lang, t, run, pending, print }: P) {
+export function Settings({ state, me, staff, lang, t, run, pending, print, onSession }: P) {
   const s = state.settings ?? { name: '', note: '' }, l = look(state.settings);
   const set = (p: object) => run(x => ({ ...x, settings: { name: '', note: '', ...x.settings, ...p } }));
   const setLook = (p: object) => set({ look: { ...l, ...p } });
@@ -32,7 +33,7 @@ export function Settings({ state, me, staff, lang, t, run, pending, print }: P) 
     const rows = health(state, staff, css);
     try {
       // every entry the server holds must still exist here, unchanged
-      const r = await fetch('/api/staff/audit-list', { method: 'POST', headers: { 'x-pos': '1', 'x-staff-key': localStorage.getItem('cafe-staff-key') ?? '' }, body: '{}' });
+      const r = await fetch('/api/staff/audit-list', { method: 'POST', headers: { 'x-pos': '1', 'x-device': deviceId() }, body: '{}' });
       if (!r.ok) throw new Error('audit');
       const mine = new Map(state.audit.map(a => [a.id, JSON.stringify(a)]));
       rows.push(['hAudit', ((await r.json()).entries as { id: string; venue?: string }[]).filter(e => e.venue === state.venueId).every(({ venue: _, ...e }) => mine.get(e.id) === JSON.stringify(e))]);
@@ -46,7 +47,7 @@ export function Settings({ state, me, staff, lang, t, run, pending, print }: P) 
     if (run(x => wipe(x, me, keep, resetTables ? seedTables : undefined))) setWord('');
   }
   return <div className="grid gap-4 lg:grid-cols-2">
-    <StaffPanel staff={staff} me={me} t={t} run={run} />
+    <StaffPanel staff={staff} me={me} t={t} onSession={onSession} />
     <ReceiptSettings state={state} me={me} lang={lang} t={t} run={run} print={print} />
     <section className="panel grid gap-3 rounded-2xl p-4"><h2 className="text-lg font-bold">{t('appearance')}</h2>
       <label>{t('logo')} <input type="file" accept="image/*" onChange={upload(240, logo => set({ logo }))} /></label>

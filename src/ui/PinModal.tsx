@@ -1,10 +1,8 @@
 import { useRef, useState } from 'react';
 import { X } from 'lucide-react';
-import { findByPin } from '../services/pin';
 import { Attribution } from './Branding';
-import type { Staff } from '../domain/types';
 
-export function PinModal({ lang, staff, t, onOk, onClose }: { lang?: React.ReactNode; staff: Staff[]; t: (k: string) => string; onOk: (s: Staff) => void; onClose?: () => void }) {
+export function PinModal({ lang, t, verify, onClose }: { lang?: React.ReactNode; t: (k: string) => string; verify: (pin: string) => Promise<void>; onClose?: () => void }) {
   const [pin, setPin] = useState(''), [err, setErr] = useState('');
   const busy = useRef(false);
   async function press(k: string) {
@@ -14,9 +12,7 @@ export function PinModal({ lang, staff, t, onOk, onClose }: { lang?: React.React
     if (p.length < 6) return;
     busy.current = true;
     try {
-      const s = await findByPin(staff, p);
-      if (s) return onOk(s);
-      setErr('wrongPin');
+      await verify(p);
     } catch (e) { setErr((e as Error).message); }
     finally { busy.current = false; setPin(''); }
   }

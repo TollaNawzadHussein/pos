@@ -218,11 +218,27 @@ export const d = {
   resetTables: ['مێزەکان بگەڕێنەوە بۆ ٢٠ مێزی بنەڕەت', 'Reset to the 20 default tables'],
   syncing: ['هاوکات دەکرێت', 'Syncing'],
   notSynced: ['هاوکات نەکراوە', 'Not synced'],
+  storeDown: ['پەیوەندی بە سێرڤەری هەژمارەکان نەکرا', "Cannot reach the account server"],
+  retry: ['دووبارە هەوڵبدەرەوە', "Try again"],
+  alreadySetUp: ['خاوەن پێشتر دانراوە', "The owner already exists"],
+  badSetupKey: ['کلیلی دانان هەڵەیە', "Wrong setup key"],
+  signIn: ['دووبارە بچۆ ژوورەوە', "Please sign in again"],
+  notCashier: ['ئەمە ئامێری کاشێر نییە', "This is not the cashier device"],
+  notCashierInfo: ['تۆمارەکانی فرۆشتن تەنها لە ئامێری کاشێرن. ئەگەر ئەم ئامێرە بکەیتە کاشێر، سەرەتا باکئەپی کاشێر لێرە بگەڕێنەرەوە', "Sales records live only on the cashier device. If you move the till here, restore its backup on this device first"],
+  useDevice: ['بیکە ئامێری کاشێر', "Use this device as the cashier"],
 } as const;
 export type Key = keyof typeof d;
 export type UiLang = 'ckb' | 'bad' | 'en';
 // Badini falls back to Sorani, never to English
 export const badini: Record<string, string> = {
+  storeDown: 'پەیوەندی ب سێرڤەرێ هەژماران نەهاتە کرن',
+  retry: 'دیسا هەول بدە',
+  alreadySetUp: 'خودان بەری نوکە هاتیە دانان',
+  badSetupKey: 'کلیلا دانانێ خەلەتە',
+  signIn: 'دیسا بچە ژوور',
+  notCashier: 'ئەڤە ئامێرێ کاشێری نینە',
+  notCashierInfo: 'تۆمارێن فرۆتنێ بتنێ ل ئامێرێ کاشێرینە. ئەگەر ڤی ئامێری بکەیە کاشێر، ل دەستپێکێ باکئەپا کاشێری لێرە بزڤڕینە',
+  useDevice: 'بکە ئامێرێ کاشێری',
   resetTables: 'مێزان بزڤڕینە ٢٠ مێزێن دەستپێکێ',
   syncing: 'دهێتە هەڤدەمکرن',
   notSynced: 'نەهاتیە هەڤدەمکرن',
