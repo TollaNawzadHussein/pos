@@ -1,0 +1,2018 @@
+[
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "available",
+  "en": "Available",
+  "sorani": "بەتاڵ",
+  "badini": "ڤالا"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "seated",
+  "en": "Seated",
+  "sorani": "دانیشتوو",
+  "badini": "ڕوونشتیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "sent",
+  "en": "Sent",
+  "sorani": "نێردراوە",
+  "badini": "هاتە فرێکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "bill_requested",
+  "en": "Bill requested",
+  "sorani": "داوای حساب",
+  "badini": "حساب خواستیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "table",
+  "en": "Table",
+  "sorani": "مێزی",
+  "badini": "مێزا"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "min",
+  "en": "min",
+  "sorani": "خولەک",
+  "badini": "خولەک"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "send",
+  "en": "Send to kitchen / bar",
+  "sorani": "ناردن بۆ چێشتخانە / بار",
+  "badini": "فرێکە مەتبەخ / بار"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "bill",
+  "en": "Request bill",
+  "sorani": "داوای حساب",
+  "badini": "خواستنا حسابی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "transfer",
+  "en": "Transfer",
+  "sorani": "گواستنەوە",
+  "badini": "ڤەگوهاستن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "merge",
+  "en": "Merge",
+  "sorani": "تێکەڵکردن",
+  "badini": "تێکهەلکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "cash",
+  "en": "Cash",
+  "sorani": "کاش",
+  "badini": "کاش"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "card",
+  "en": "Card",
+  "sorani": "کارت",
+  "badini": "کارت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "subtotal",
+  "en": "Subtotal",
+  "sorani": "کۆی لاوەکی",
+  "badini": "کۆمێ لاوەکی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "total",
+  "en": "Total",
+  "sorani": "کۆی گشتی",
+  "badini": "کۆمێ گشتی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "due",
+  "en": "Due",
+  "sorani": "ماوە",
+  "badini": "مایە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "split",
+  "en": "Split bill",
+  "sorani": "دابەشکردنی حساب",
+  "badini": "پارڤەکرنا حسابی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "equal",
+  "en": "Equal shares",
+  "sorani": "بەشی یەکسان",
+  "badini": "پشکێن وەکهەڤ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "payShare",
+  "en": "Pay one share",
+  "sorani": "پارەدانی یەک بەش",
+  "badini": "دانا ئێک پشکێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "paySel",
+  "en": "Pay selected",
+  "sorani": "پارەدانی هەڵبژێردراو",
+  "badini": "دانا هەلبژارتی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "note",
+  "en": "Note",
+  "sorani": "تێبینی",
+  "badini": "تێبینی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "void",
+  "en": "Void",
+  "sorani": "سڕینەوە",
+  "badini": "ژێبرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "reason",
+  "en": "Reason",
+  "sorani": "هۆکار",
+  "badini": "ئەگەر"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "mpin",
+  "en": "Manager PIN",
+  "sorani": "PIN ـی بەڕێوەبەر",
+  "badini": "PIN ـێ ڕێڤەبەری"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "search",
+  "en": "Search",
+  "sorani": "گەڕان",
+  "badini": "لێگەریان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "all",
+  "en": "All",
+  "sorani": "هەموو",
+  "badini": "هەمی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "staff",
+  "en": "Switch staff",
+  "sorani": "گۆڕینی کارمەند",
+  "badini": "گوهۆڕینا کارمەندی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "enterPin",
+  "en": "Enter PIN",
+  "sorani": "PIN بنووسە",
+  "badini": "PIN بنڤیسە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "audit",
+  "en": "Audit log",
+  "sorani": "تۆماری چاودێری",
+  "badini": "تۆمارا چاڤدێریێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "empty",
+  "en": "No entries yet",
+  "sorani": "هیچ تۆمارێک نییە",
+  "badini": "چ تۆمار نینن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "pick",
+  "en": "Choose a table",
+  "sorani": "مێزێک هەڵبژێرە",
+  "badini": "مێزەکێ هەلبژێرە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "noOrder",
+  "en": "This table has no order",
+  "sorani": "داواکاری نییە",
+  "badini": "ئەڤ مێزە داخازی نینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "soldOut",
+  "en": "Sold out",
+  "sorani": "نەماوە",
+  "badini": "نەمایە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "needManager",
+  "en": "Manager PIN required",
+  "sorani": "تەنها بەڕێوەبەر",
+  "badini": "PIN ـێ ڕێڤەبەری دڤێت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "needReason",
+  "en": "Enter a reason",
+  "sorani": "هۆکار بنووسە",
+  "badini": "ئەگەرەکێ بنڤیسە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "busy",
+  "en": "That table is occupied",
+  "sorani": "مێزەکە گیراوە",
+  "badini": "ئەڤ مێزە یێ گرتیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "wrongPin",
+  "en": "Wrong PIN",
+  "sorani": "PIN هەڵەیە",
+  "badini": "PIN خەلەتە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "locked",
+  "en": "Wait 30 seconds",
+  "sorani": "٣٠ چرکە چاوەڕێ بکە",
+  "badini": "٣٠ چرکەیا خۆ بگرە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "nothingDue",
+  "en": "Nothing to pay",
+  "sorani": "هیچ بڕێک نییە",
+  "badini": "چ بڕ نینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "sendFirst",
+  "en": "Send those items first",
+  "sorani": "سەرەتا بینێرە",
+  "badini": "ل دەستپێکێ فرێکە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "partPaid",
+  "en": "Partly paid: use equal shares",
+  "sorani": "بەشێکی دراوە؛ بەشی یەکسان بەکاربهێنە",
+  "badini": "پشکەک هاتە دان؛ پشکێن وەکهەڤ بکاربینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "same",
+  "en": "Choose another table",
+  "sorani": "مێزێکی تر هەڵبژێرە",
+  "badini": "مێزەکا دی هەلبژێرە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "map",
+  "en": "Table map",
+  "sorani": "نەخشەی مێزەکان",
+  "badini": "نەخشێ مێزان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "finance",
+  "en": "Expenses",
+  "sorani": "خەرجییەکان",
+  "badini": "مەزاختی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "menu",
+  "en": "Menu",
+  "sorani": "مینیو",
+  "badini": "مینیو"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "shift",
+  "en": "Shift",
+  "sorani": "شەفت",
+  "badini": "شەفت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "water",
+  "en": "Water",
+  "sorani": "ئاو",
+  "badini": "ئاڤ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "electricity",
+  "en": "Electricity",
+  "sorani": "کارەبا",
+  "badini": "کارەبە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "generator",
+  "en": "Generator",
+  "sorani": "مۆلیدە",
+  "badini": "مۆلیدە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "rent",
+  "en": "Rent",
+  "sorani": "کرێ",
+  "badini": "کرێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "equipment",
+  "en": "Equipment",
+  "sorani": "کەلوپەل",
+  "badini": "کەلوپەل"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "supplies",
+  "en": "Supplies",
+  "sorani": "کەرەستەی خاو",
+  "badini": "کەرەستێن خاڤ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "amount",
+  "en": "Amount",
+  "sorani": "بڕ",
+  "badini": "بڕ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "drawer",
+  "en": "Paid from drawer",
+  "sorani": "لە قاسە دراوە",
+  "badini": "ژ قاسێ هاتیە دان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "photo",
+  "en": "Photo",
+  "sorani": "وێنە",
+  "badini": "وێنە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "save",
+  "en": "Save",
+  "sorani": "پاشەکەوت",
+  "badini": "پاراستن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "saveCat",
+  "en": "Save category",
+  "sorani": "پاشەکەوتی پۆل",
+  "badini": "پاراستنا پۆلی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "edit",
+  "en": "Edit",
+  "sorani": "دەستکاری",
+  "badini": "دەستکاریکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "remove",
+  "en": "Delete",
+  "sorani": "سڕینەوە",
+  "badini": "ژێبرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "sure",
+  "en": "Confirm delete",
+  "sorani": "دڵنیایت؟",
+  "badini": "تو پشتڕاستی؟"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "from",
+  "en": "From",
+  "sorani": "لە",
+  "badini": "ژ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "to",
+  "en": "To",
+  "sorani": "بۆ",
+  "badini": "بۆ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "revenue",
+  "en": "Gross revenue",
+  "sorani": "داهاتی گشتی",
+  "badini": "داهاتێ گشتی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "expenses",
+  "en": "Expenses",
+  "sorani": "خەرجی",
+  "badini": "مەزاختی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "net",
+  "en": "Net balance",
+  "sorani": "قازانجی پاک",
+  "badini": "قازانجا پاقژ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "name",
+  "en": "Name",
+  "sorani": "ناو",
+  "badini": "ناڤ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "price",
+  "en": "Price",
+  "sorani": "نرخ",
+  "badini": "بها"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "bar",
+  "en": "Bar",
+  "sorani": "بار",
+  "badini": "بار"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "kitchen",
+  "en": "Kitchen",
+  "sorani": "چێشتخانە",
+  "badini": "متبەخ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "archive",
+  "en": "Archive",
+  "sorani": "ئەرشیف",
+  "badini": "ئەرشیف"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "restore",
+  "en": "Restore",
+  "sorani": "گەڕاندنەوە",
+  "badini": "زڤڕاندن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "inStock",
+  "en": "In stock",
+  "sorani": "بەردەستە",
+  "badini": "هەیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "openShift",
+  "en": "Open shift",
+  "sorani": "کردنەوەی شەفت",
+  "badini": "ڤەکرنا شەفتێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "closeShift",
+  "en": "Close shift",
+  "sorani": "داخستنی شەفت",
+  "badini": "گرتنا شەفتێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "openingCash",
+  "en": "Opening cash",
+  "sorani": "پارەی سەرەتا",
+  "badini": "پارێ دەستپێکێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "drawerExpenses",
+  "en": "Drawer expenses",
+  "sorani": "خەرجی لە قاسە",
+  "badini": "مەزاختیێن قاسێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "expected",
+  "en": "Expected cash",
+  "sorani": "کاشی چاوەڕوانکراو",
+  "badini": "کاشێ چاڤەڕێکری"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "counted",
+  "en": "Counted cash",
+  "sorani": "کاشی ژمێردراو",
+  "badini": "کاشێ هژمارتی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "difference",
+  "en": "Difference",
+  "sorani": "جیاوازی",
+  "badini": "جیاوازی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "tickets",
+  "en": "Paid tickets",
+  "sorani": "پسوڵەی دراو",
+  "badini": "وەسلێن هاتینە دان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "openCount",
+  "en": "Open tables",
+  "sorani": "مێزی کراوە",
+  "badini": "مێزێن ڤەکری"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "unpaid",
+  "en": "Partly paid",
+  "sorani": "بەشێکی دراوە",
+  "badini": "پشکەک هاتە دان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "acceptOpen",
+  "en": "There are unpaid tables. Close the shift anyway",
+  "sorani": "مێزی پارەنەدراو هەیە. دڵنیام لە داخستنی شەفت",
+  "badini": "مێزێن نەدای هەنە. دیسا شەفتێ بگرە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "approved",
+  "en": "approved by",
+  "sorani": "ڕەزامەندی",
+  "badini": "پەسەندکرن ژ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "openTables",
+  "en": "Confirm the open tables first",
+  "sorani": "مێزی کراوە هەیە",
+  "badini": "ل دەستپێکێ مێزێن ڤەکری پشتڕاست بکە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "noShift",
+  "en": "Open a shift first",
+  "sorani": "سەرەتا شەفت بکەرەوە",
+  "badini": "ل دەستپێکێ شەفتێ ڤەکە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "shiftOpen",
+  "en": "A shift is already open",
+  "sorani": "شەفتێک کراوەیە",
+  "badini": "شەفتەک یا ڤەکریە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "shiftClosed",
+  "en": "That shift is closed",
+  "sorani": "شەفتەکە داخراوە",
+  "badini": "شەفت یا گرتیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "badAmount",
+  "en": "Enter a valid amount",
+  "sorani": "بڕێکی دروست بنووسە",
+  "badini": "بڕەکێ دروست بنڤیسە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "needName",
+  "en": "Fill in both names and a category",
+  "sorani": "ناوەکان و پۆل پڕبکەوە",
+  "badini": "ناڤ و پۆلی پڕ بکە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "saveFailed",
+  "en": "Could not save",
+  "sorani": "پاشەکەوت نەکرا",
+  "badini": "نەهاتە پاراستن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "kds",
+  "en": "Kitchen / bar",
+  "sorani": "مەتبەخ و بار",
+  "badini": "مەتبەخ و بار"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "receipts",
+  "en": "Receipts",
+  "sorani": "پسوڵەکان",
+  "badini": "وەسل"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "data",
+  "en": "Data",
+  "sorani": "داتا",
+  "badini": "داتا"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "print",
+  "en": "Print",
+  "sorani": "چاپ",
+  "badini": "چاپکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "ticket",
+  "en": "Kitchen ticket",
+  "sorani": "پسوڵەی مەتبەخ",
+  "badini": "وەسلا متبەخێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "discount",
+  "en": "Discount",
+  "sorani": "داشکاندن",
+  "badini": "داشکاندن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "tax",
+  "en": "Tax",
+  "sorani": "باج",
+  "badini": "باج"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "share",
+  "en": "Bill share",
+  "sorani": "بەشی حساب",
+  "badini": "پشکا حسابی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "paid",
+  "en": "Paid",
+  "sorani": "دراوە",
+  "badini": "هاتە دان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "unpaidBill",
+  "en": "Not yet paid",
+  "sorani": "هێشتا پارە نەدراوە",
+  "badini": "هێشتا پارە نەهاتیە دان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "new",
+  "en": "New",
+  "sorani": "نوێ",
+  "badini": "نوی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "preparing",
+  "en": "Preparing",
+  "sorani": "ئامادەکردن",
+  "badini": "دهێتە بەرهەڤکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "ready",
+  "en": "Ready",
+  "sorani": "ئامادەیە",
+  "badini": "بەرهەڤە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "served",
+  "en": "Served",
+  "sorani": "پێشکەشکرا",
+  "badini": "هاتە پێشکێشکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "noTickets",
+  "en": "No tickets",
+  "sorani": "هیچ داواکارییەک نییە",
+  "badini": "چ داخازی نینن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "storeName",
+  "en": "Store name",
+  "sorani": "ناوی فرۆشگا",
+  "badini": "ناڤێ دوکانێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "footer",
+  "en": "Footer note",
+  "sorani": "تێبینی خوارەوە",
+  "badini": "تێبینیا خوارێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "exportJson",
+  "en": "Export JSON backup",
+  "sorani": "باکئەپی JSON",
+  "badini": "باکئەپا JSON"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "salesCsv",
+  "en": "Sales CSV",
+  "sorani": "فرۆش CSV",
+  "badini": "فرۆتن CSV"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "expensesCsv",
+  "en": "Expenses CSV",
+  "sorani": "خەرجی CSV",
+  "badini": "مەزاختی CSV"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "restoreFile",
+  "en": "Restore from file",
+  "sorani": "گەڕاندنەوە لە فایل",
+  "badini": "زڤڕاندن ژ فایلی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "nowCount",
+  "en": "Now",
+  "sorani": "ئێستا",
+  "badini": "نوکە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "fileCount",
+  "en": "File",
+  "sorani": "فایل",
+  "badini": "فایل"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "overwrite",
+  "en": "Current data will be replaced. I am sure",
+  "sorani": "داتای ئێستا دەگۆڕدرێت. دڵنیام",
+  "badini": "داتایێن نوکە دێ هێنە گوهۆڕین. ئەز پشتڕاستم"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "orders",
+  "en": "Orders",
+  "sorani": "داواکارییەکان",
+  "badini": "داخازی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "payments",
+  "en": "Payments",
+  "sorani": "پارەدانەکان",
+  "badini": "پارەدان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "categories",
+  "en": "Categories",
+  "sorani": "پۆلەکان",
+  "badini": "پۆل"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "shifts",
+  "en": "Shifts",
+  "sorani": "شەفتەکان",
+  "badini": "شەفت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "badFile",
+  "en": "Not a backup file",
+  "sorani": "فایلەکە باکئەپ نییە",
+  "badini": "ئەڤە فایلێ باکئەپێ نینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "badVersion",
+  "en": "Unsupported backup version",
+  "sorani": "وەشانی فایل ناگونجێت",
+  "badini": "ڤێرژنا فایلی ناگونجیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "badData",
+  "en": "The file data is invalid",
+  "sorani": "داتای فایلەکە تێکچووە",
+  "badini": "داتایێن فایلی خراب بووینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "online",
+  "en": "Online",
+  "sorani": "ئۆنلاین",
+  "badini": "ئۆنلاین"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "offline",
+  "en": "Offline",
+  "sorani": "ئۆفلاین",
+  "badini": "ئۆفلاین"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "localOnly",
+  "en": "this device only",
+  "sorani": "تەنها لەم ئامێرە",
+  "badini": "بتنێ ل ڤی ئامێری"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "unsaved",
+  "en": "changes not backed up",
+  "sorani": "گۆڕانی بێ باکئەپ",
+  "badini": "گوهۆڕینێن بێ باکئەپ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "qrOn",
+  "en": "QR ordering is on",
+  "sorani": "داواکاری QR چالاکە",
+  "badini": "داخازیا QR کار دکەت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "qrOff",
+  "en": "QR ordering is off",
+  "sorani": "داواکاری QR ناچالاکە",
+  "badini": "داخازیا QR کار ناکەت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "tents",
+  "en": "Print table QR sheet",
+  "sorani": "چاپی QR ـی مێزەکان",
+  "badini": "چاپکرنا QR ـێن مێزان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "code",
+  "en": "Table code",
+  "sorani": "کۆدی مێز",
+  "badini": "کۆدا مێزێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "qrSlip",
+  "en": "Session QR slip",
+  "sorani": "QR ـی ئەم دانیشتنە",
+  "badini": "QR ـێ ڤێ ڕوونشتنێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "newCode",
+  "en": "New code",
+  "sorani": "کۆدی نوێ",
+  "badini": "کۆدەکا نوی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "guestOrder",
+  "en": "Guest request",
+  "sorani": "داواکاری کڕیار",
+  "badini": "داخازیا مێڤانی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "waiterCall",
+  "en": "Waiter call",
+  "sorani": "کڕیار بانگت دەکات",
+  "badini": "مێڤان گازی تە دکەت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "answered",
+  "en": "Answered",
+  "sorani": "وەڵامدرایەوە",
+  "badini": "هاتە بەرسڤدان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "approve",
+  "en": "Approve",
+  "sorani": "پەسەندکردن",
+  "badini": "پەسەندکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "approveSend",
+  "en": "Approve and send",
+  "sorani": "پەسەند و ناردن",
+  "badini": "پەسەندکرن و فرێکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "reject",
+  "en": "Reject",
+  "sorani": "ڕەتکردنەوە",
+  "badini": "ڕەتکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "scanNow",
+  "en": "Scan to order",
+  "sorani": "بۆ داواکردن سکان بکە",
+  "badini": "بۆ داخازیێ سکان بکە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "scanAsk",
+  "en": "Scan, then ask staff for the code",
+  "sorani": "سکان بکە و کۆدەکە لە کارمەند وەربگرە",
+  "badini": "سکان بکە و کۆدێ ژ کارمەندی وەربگرە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "handled",
+  "en": "Already handled",
+  "sorani": "پێشتر وەڵامدراوەتەوە",
+  "badini": "بەری نوکە هاتە بەرسڤدان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "expired",
+  "en": "That code has expired",
+  "sorani": "کۆدەکە بەسەرچووە",
+  "badini": "کۆد ب سەرڤە چوو"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "nothingToAdd",
+  "en": "Nothing to add",
+  "sorani": "هیچ بابەتێک نییە",
+  "badini": "تشتەک نینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "settings",
+  "en": "Settings",
+  "sorani": "ڕێکخستن",
+  "badini": "ڕێکخستن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "appearance",
+  "en": "Brand and appearance",
+  "sorani": "ناسنامە و ڕووکار",
+  "badini": "ناسنامە و ڕووکار"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "logo",
+  "en": "Logo",
+  "sorani": "لۆگۆ",
+  "badini": "لۆگۆ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "background",
+  "en": "Background",
+  "sorani": "باکگراوند",
+  "badini": "پاشبنەما"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "dim",
+  "en": "Dimming",
+  "sorani": "تاریککردن",
+  "badini": "تاریکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "blur",
+  "en": "Blur",
+  "sorani": "تەڵخی",
+  "badini": "شێلیکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "taxOn",
+  "en": "Tax on new orders",
+  "sorani": "باج لەسەر داواکاری نوێ",
+  "badini": "باج ل سەر داخازیێن نوی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "resetLook",
+  "en": "Reset to default",
+  "sorani": "گەڕانەوە بۆ بنەڕەت",
+  "badini": "زڤڕاندن بۆ دەستپێکێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "tables",
+  "en": "Tables",
+  "sorani": "مێزەکان",
+  "badini": "مێز"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "seats",
+  "en": "seats",
+  "sorani": "کورسی",
+  "badini": "کورسی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "venues",
+  "en": "Venues",
+  "sorani": "لق و فرۆشگاکان",
+  "badini": "لق و دوکان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "newVenue",
+  "en": "New venue",
+  "sorani": "لقی نوێ",
+  "badini": "لقەکێ نوی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "wipeInfo",
+  "en": "Clears this venue's records. A backup downloads first and the audit log is kept",
+  "sorani": "سڕینەوەی تۆمارەکانی ئەم لقە. باکئەپ دادەبەزێت و تۆماری چاودێری دەمێنێت",
+  "badini": "تۆمارێن ڤی لقی دێ هێنە ژێبرن. باکئەپ دێ هێتە داگرتن و تۆمارا چاڤدێریێ دمینیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "keepMenu",
+  "en": "Keep the menu",
+  "sorani": "مینیو بهێڵەرەوە",
+  "badini": "مینیوێ بهێلە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "wipe",
+  "en": "Wipe data",
+  "sorani": "سڕینەوەی داتا",
+  "badini": "ژێبرنا داتایان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "health",
+  "en": "System health",
+  "sorani": "پشکنینی ئامادەیی",
+  "badini": "پشکنینا بەرهەڤیێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "runCheck",
+  "en": "Run checks",
+  "sorani": "پشکنین",
+  "badini": "پشکنین"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "hData",
+  "en": "Data passes backup validation",
+  "sorani": "داتا و باکئەپ دروستن",
+  "badini": "داتا و باکئەپ دروستن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "hPrint",
+  "en": "Print styles present",
+  "sorani": "ستایلی چاپ هەیە",
+  "badini": "ستایلێ چاپێ هەیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "hKds",
+  "en": "Kitchen view has no prices",
+  "sorani": "شاشەی مەتبەخ بێ نرخە",
+  "badini": "شاشەیا متبەخێ بێ بهایە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "hManager",
+  "en": "An active manager exists",
+  "sorani": "بەڕێوەبەرێک هەیە",
+  "badini": "ڕێڤەبەرەک هەیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "hPins",
+  "en": "Demo manager PIN changed",
+  "sorani": "PIN ـی نموونەیی گۆڕدراوە",
+  "badini": "PIN ـێ نموونەیی هاتە گوهۆڕین"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "badTable",
+  "en": "Enter a name and seat count",
+  "sorani": "ناو و ژمارەی کورسی بنووسە",
+  "badini": "ناڤ و هژمارا کورسیان بنڤیسە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "dupTable",
+  "en": "That table name exists",
+  "sorani": "ئەم ناوە هەیە",
+  "badini": "ئەڤ ناڤە هەیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "tableInUse",
+  "en": "This table has an open order or request",
+  "sorani": "مێزەکە داواکاری کراوەی هەیە",
+  "badini": "ئەڤ مێزە داخازیەکا ڤەکری هەیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "closeFirst",
+  "en": "Close all tables and the shift first",
+  "sorani": "سەرەتا مێز و شەفت دابخە",
+  "badini": "ل دەستپێکێ مێز و شەفتێ بگرە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "otherVenue",
+  "en": "This backup belongs to another venue",
+  "sorani": "ئەم باکئەپە هی لقێکی ترە",
+  "badini": "ئەڤ باکئەپە یێ لقەکێ دیە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "payroll",
+  "en": "Payroll and private",
+  "sorani": "مووچە و دارایی تایبەت",
+  "badini": "مووچە و داراییا تایبەت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "passphrase",
+  "en": "Owner passphrase",
+  "sorani": "وشەی نهێنی خاوەن",
+  "badini": "پەیڤا نهێنی یا خودانی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "unlock",
+  "en": "Unlock",
+  "sorani": "کردنەوە",
+  "badini": "ڤەکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "createPass",
+  "en": "Set passphrase",
+  "sorani": "دانانی وشەی نهێنی",
+  "badini": "دانانا پەیڤا نهێنی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "passWarn",
+  "en": "At least 8 characters. If forgotten, the data cannot be recovered",
+  "sorani": "لانیکەم ٨ پیت. ئەگەر لەبیر بچێت، داتاکە ناگەڕێتەوە",
+  "badini": "کێمترین ٨ پیت. ئەگەر ژبیر بکەی، داتا نازڤڕیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "shortPass",
+  "en": "Use at least 8 characters",
+  "sorani": "لانیکەم ٨ پیت",
+  "badini": "کێمترین ٨ پیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "wrongPass",
+  "en": "Wrong passphrase",
+  "sorani": "وشەی نهێنی هەڵەیە",
+  "badini": "پەیڤا نهێنی خەلەتە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "salary",
+  "en": "Salary",
+  "sorani": "مووچە",
+  "badini": "مووچە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "advance",
+  "en": "Advance",
+  "sorani": "پێشەکی",
+  "badini": "پێشەکی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "bonus",
+  "en": "Bonus",
+  "sorani": "پاداشت",
+  "badini": "خەلات"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "draw",
+  "en": "Owner draw",
+  "sorani": "ڕاکێشانی خاوەن",
+  "badini": "ڕاکێشانا خودانی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "netAfterPay",
+  "en": "Net after payroll",
+  "sorani": "قازانج دوای مووچە",
+  "badini": "قازانج پشتی مووچەی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "lockNow",
+  "en": "Lock",
+  "sorani": "داخستن",
+  "badini": "گرتن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "lookup",
+  "en": "QR code check",
+  "sorani": "پشکنینی کۆدی QR",
+  "badini": "پشکنینا کۆدا QR"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "codeOk",
+  "en": "The code is valid",
+  "sorani": "کۆدەکە دروستە",
+  "badini": "کۆد دروستە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "noTable",
+  "en": "No such table",
+  "sorani": "مێزەکە نییە",
+  "badini": "ئەڤ مێزە نینە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "archivedTable",
+  "en": "That table is archived",
+  "sorani": "مێزەکە ئەرشیف کراوە",
+  "badini": "ئەڤ مێزە هاتیە ئەرشیفکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "badCode",
+  "en": "Wrong or expired code",
+  "sorani": "کۆدەکە هەڵەیە یان بەسەرچووە",
+  "badini": "کۆد خەلەتە یان ب سەرڤە چوویە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "addTable",
+  "en": "Add table",
+  "sorani": "زیادکردنی مێز",
+  "badini": "زێدەکرنا مێزێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "pending",
+  "en": "Pending QR",
+  "sorani": "چاوەڕوانی QR",
+  "badini": "چاڤەڕێیا QR"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "occupied",
+  "en": "Occupied",
+  "sorani": "گیراو",
+  "badini": "گرتی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "manager",
+  "en": "Manager",
+  "sorani": "بەڕێوەبەر",
+  "badini": "ڕێڤەبەر"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "cashier",
+  "en": "Cashier",
+  "sorani": "کاشێر",
+  "badini": "کاشێر"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "waiter",
+  "en": "Waiter",
+  "sorani": "گارسۆن",
+  "badini": "گارسۆن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "zreport",
+  "en": "Z-Report",
+  "sorani": "ڕاپۆرتی شەفت",
+  "badini": "ڕاپۆرتا شەفتێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aAddExp",
+  "en": "Expense added",
+  "sorani": "خەرجی زیادکرا",
+  "badini": "مەزاختی هاتە زێدەکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aEditExp",
+  "en": "Expense edited",
+  "sorani": "خەرجی گۆڕدرا",
+  "badini": "مەزاختی هاتە گوهۆڕین"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aDelExp",
+  "en": "Expense deleted",
+  "sorani": "خەرجی سڕایەوە",
+  "badini": "مەزاختی هاتە ژێبرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aEditTable",
+  "en": "Table edited",
+  "sorani": "دەستکاری مێز",
+  "badini": "دەستکاریا مێزێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "staffKey",
+  "en": "Staff key (online hosting only)",
+  "sorani": "کلیلی کارمەند (تەنها بۆ سێرڤەری ئۆنلاین)",
+  "badini": "کلیلا کارمەندی (بتنێ بۆ سێرڤەرێ ئۆنلاین)"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "owner",
+  "en": "Owner",
+  "sorani": "خاوەن",
+  "badini": "خودان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "setupTitle",
+  "en": "Create the owner account",
+  "sorani": "دانانی خاوەنی سیستەم",
+  "badini": "دانانا خودانێ سیستەمی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "pinRule",
+  "en": "6-digit PIN, not an easy one",
+  "sorani": "PIN ـی ٦ ژمارەیی، ئاسان نەبێت",
+  "badini": "PIN ـێ ٦ ژمارەیی، ب ساناهی نەبیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "pinAgain",
+  "en": "Repeat PIN",
+  "sorani": "PIN دووبارە",
+  "badini": "PIN دوبارە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "newPin",
+  "en": "New PIN",
+  "sorani": "PIN ـی نوێ",
+  "badini": "PIN ـێ نوی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "newStaff",
+  "en": "New staff",
+  "sorani": "کارمەندی نوێ",
+  "badini": "کارمەندێ نوی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "staffTitle",
+  "en": "Staff and PINs",
+  "sorani": "کارمەند و PIN",
+  "badini": "کارمەند و PIN"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "deactivate",
+  "en": "Deactivate",
+  "sorani": "ناچالاککردن",
+  "badini": "ناچالاککرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "weakPin",
+  "en": "Use 6 digits that are not easy to guess",
+  "sorani": "PIN دەبێت ٦ ژمارە بێت و ئاسان نەبێت",
+  "badini": "PIN دڤێت ٦ ژمارە بیت و ب ساناهی نەبیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "pinTaken",
+  "en": "That PIN is already used",
+  "sorani": "ئەم PIN ـە بەکارهاتووە",
+  "badini": "ئەڤ PIN ـە هاتیە بکارئینان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "pinMismatch",
+  "en": "The PINs differ",
+  "sorani": "PIN ـەکان وەک یەک نین",
+  "badini": "PIN وەک ئێک نینن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "needOwner",
+  "en": "Only the owner can do this",
+  "sorani": "تەنها خاوەن دەتوانێت",
+  "badini": "بتنێ خودان دشێت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "lastOwner",
+  "en": "One active owner must remain",
+  "sorani": "دەبێت خاوەنێکی چالاک بمێنێت",
+  "badini": "دڤێت خودانەکێ چالاک بمینیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "hAudit",
+  "en": "Audit log matches the server copy",
+  "sorani": "تۆماری چاودێری لەگەڵ سێرڤەر یەکدەگرێتەوە",
+  "badini": "تۆمارا چاڤدێریێ دگەل سێرڤەری وەک ئێکە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "paidLock",
+  "en": "This bill is partly paid",
+  "sorani": "بەشێکی حساب دراوە",
+  "badini": "پشکەک ژ حسابی هاتیە دان"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "noItem",
+  "en": "Item not found",
+  "sorani": "بابەتەکە نەدۆزرایەوە",
+  "badini": "تشت نەهاتە دیتن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "theme",
+  "en": "Light / dark",
+  "sorani": "ڕووناک / تاریک",
+  "badini": "ڕۆن / تاری"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "close",
+  "en": "Close",
+  "sorani": "داخستن",
+  "badini": "گرتن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aStaffOwner",
+  "en": "Owner account created",
+  "sorani": "هەژماری خاوەن دروستکرا",
+  "badini": "هەژمارا خودانی هاتە چێکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aStaffAdded",
+  "en": "Staff added",
+  "sorani": "کارمەند زیادکرا",
+  "badini": "کارمەند هاتە زێدەکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aStaffPin",
+  "en": "PIN changed",
+  "sorani": "PIN گۆڕدرا",
+  "badini": "PIN هاتە گوهۆڕین"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aStaffEdit",
+  "en": "Staff edited",
+  "sorani": "کارمەند دەستکاریکرا",
+  "badini": "دەستکاریا کارمەندی هاتە کرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "aStaffOff",
+  "en": "Staff deactivated",
+  "sorani": "کارمەند ناچالاککرا",
+  "badini": "کارمەند هاتە ناچالاککرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "venueId",
+  "en": "Venue ID",
+  "sorani": "ناسنامەی لق",
+  "badini": "ناسناما لقی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "qrExport",
+  "en": "Print or export QR",
+  "sorani": "چاپ و هەناردەی QR",
+  "badini": "چاپ و دەرئێخستنا QR"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "paper",
+  "en": "Paper size",
+  "sorani": "قەبارەی کاغەز",
+  "badini": "مەزناهیا کاغەزێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "withCode",
+  "en": "Include the table code",
+  "sorani": "کۆدی مێزی تێدابێت",
+  "badini": "کۆدا مێزێ تێدا بیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "codeExpires",
+  "en": "This QR stops working when the table closes",
+  "sorani": "ئەم QR ـە کاتێک مێزەکە دادەخرێت بەسەردەچێت",
+  "badini": "ئەڤ QR ـە دەمێ مێز دهێتە گرتن ب سەرڤە دچیت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "receiptSettings",
+  "en": "Receipt settings",
+  "sorani": "ڕێکخستنی پسوڵە",
+  "badini": "ڕێکخستنا وەسلێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "branch",
+  "en": "Branch name",
+  "sorani": "ناوی لق",
+  "badini": "ناڤێ لقی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "address1",
+  "en": "Address line 1",
+  "sorani": "ناونیشان ١",
+  "badini": "ناڤنیشان ١"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "address2",
+  "en": "Address line 2",
+  "sorani": "ناونیشان ٢",
+  "badini": "ناڤنیشان ٢"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "phone",
+  "en": "Phone",
+  "sorani": "ژمارەی تەلەفۆن",
+  "badini": "ژمارا تەلەفۆنێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "template",
+  "en": "Template",
+  "sorani": "شێوازی پسوڵە",
+  "badini": "شێوازێ وەسلێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "tStandard",
+  "en": "Standard",
+  "sorani": "ئاسایی",
+  "badini": "ئاسایی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "tCompact",
+  "en": "Compact",
+  "sorani": "کورت",
+  "badini": "کورت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "codeMode",
+  "en": "Order code",
+  "sorani": "کۆدی داواکاری",
+  "badini": "کۆدا داخازیێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "cNone",
+  "en": "None",
+  "sorani": "هیچ",
+  "badini": "چو"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "cCode",
+  "en": "Text only",
+  "sorani": "تەنها ژمارە",
+  "badini": "بتنێ ژمارە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "cBarcode",
+  "en": "Barcode",
+  "sorani": "بارکۆد",
+  "badini": "بارکۆد"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "extraQr",
+  "en": "Extra QR image",
+  "sorani": "وێنەی QR ـی زیادە",
+  "badini": "وێنێ QR ـێ زێدە"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "previewReceipt",
+  "en": "Preview receipt",
+  "sorani": "پێشبینینی پسوڵە",
+  "badini": "پێشدیتنا وەسلێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "savedOk",
+  "en": "Saved",
+  "sorani": "پاشەکەوتکرا",
+  "badini": "هاتە پاراستن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "orderNo",
+  "en": "Order",
+  "sorani": "داواکاری",
+  "badini": "داخازی"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "staffName",
+  "en": "Staff",
+  "sorani": "کارمەند",
+  "badini": "کارمەند"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "date",
+  "en": "Date",
+  "sorani": "بەروار",
+  "badini": "ڕێکەفت"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "resetTables",
+  "en": "Reset to the 20 default tables",
+  "sorani": "مێزەکان بگەڕێنەوە بۆ ٢٠ مێزی بنەڕەت",
+  "badini": "مێزان بزڤڕینە ٢٠ مێزێن دەستپێکێ"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "syncing",
+  "en": "Syncing",
+  "sorani": "هاوکات دەکرێت",
+  "badini": "دهێتە هەڤدەمکرن"
+ },
+ {
+  "file": "src/ui/i18n.ts",
+  "key": "notSynced",
+  "en": "Not synced",
+  "sorani": "هاوکات نەکراوە",
+  "badini": "نەهاتیە هەڤدەمکرن"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "light",
+  "en": "Light",
+  "sorani": "ڕووناک",
+  "badini": "ڕۆن"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "dark",
+  "en": "Dark",
+  "sorani": "تاریک",
+  "badini": "تاری"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "menu",
+  "en": "Menu",
+  "sorani": "مینیو",
+  "badini": "مینیو"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "cur",
+  "en": "IQD",
+  "sorani": "د.ع",
+  "badini": "د.ع"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "table",
+  "en": "Table number",
+  "sorani": "ژمارەی مێز",
+  "badini": "ژمارا مێزێ"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "code",
+  "en": "Table code",
+  "sorani": "کۆدی مێز",
+  "badini": "کۆدا مێزێ"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "open",
+  "en": "View menu",
+  "sorani": "بینینی مینیو",
+  "badini": "مینیوێ ببینە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "add",
+  "en": "Add",
+  "sorani": "زیادکردن",
+  "badini": "زێدەکرن"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "call",
+  "en": "Call staff",
+  "sorani": "بانگکردنی کارمەند",
+  "badini": "گازی کارمەندی بکە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "note",
+  "en": "Note",
+  "sorani": "تێبینی",
+  "badini": "تێبینی"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "sold",
+  "en": "Sold out",
+  "sorani": "نەماوە",
+  "badini": "نەمایە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "called",
+  "en": "Staff have been told",
+  "sorani": "کارمەند ئاگادار کرایەوە",
+  "badini": "کارمەند هاتە ئاگەهدارکرن"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "ok",
+  "en": "Sent. Waiting for staff approval",
+  "sorani": "نێردرا، چاوەڕێی پەسەندکردن بە",
+  "badini": "هاتە فرێکرن، ل هیڤیا پەسەندکرنێ بە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "items",
+  "en": "items",
+  "sorani": "بابەت",
+  "badini": "تشت"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "total",
+  "en": "Total before tax",
+  "sorani": "کۆی گشتی پێش باج",
+  "badini": "کۆمێ گشتی بەری باجێ"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "send",
+  "en": "Submit for staff approval",
+  "sorani": "ناردن بۆ پەسەندکردنی کارمەند",
+  "badini": "فرێکە بۆ پەسەندکرنا کارمەندی"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "before",
+  "en": "Prepared after staff approve it",
+  "sorani": "دوای پەسەندکردن ئامادە دەکرێت",
+  "badini": "پشتی پەسەندکرنێ دهێتە بەرهەڤکرن"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "remove",
+  "en": "Remove",
+  "sorani": "لابردن",
+  "badini": "راکرن"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "help",
+  "en": "Ask staff for your table code",
+  "sorani": "کۆدی مێز لە کارمەند وەربگرە",
+  "badini": "کۆدا مێزێ ژ کارمەندی وەربگرە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "retry",
+  "en": "Try again",
+  "sorani": "دووبارە هەوڵبدەرەوە",
+  "badini": "دیسا هەول بدە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "badCode",
+  "en": "Wrong or expired code",
+  "sorani": "کۆدەکە هەڵەیە یان بەسەرچووە",
+  "badini": "کۆد خەلەتە یان ب سەرڤە چوویە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "slowDown",
+  "en": "Please wait a moment",
+  "sorani": "کەمێک چاوەڕێ بکە",
+  "badini": "کێمەکێ خۆ بگرە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "soldOut",
+  "en": "An item is sold out",
+  "sorani": "بابەتێک نەماوە",
+  "badini": "تشتەک نەمایە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "noTable",
+  "en": "Table not found",
+  "sorani": "ئەم مێزە نەدۆزرایەوە",
+  "badini": "ئەڤ مێزە نەهاتە دیتن"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "notReady",
+  "en": "The menu is not ready yet",
+  "sorani": "مینیو هێشتا ئامادە نییە",
+  "badini": "مینیو هێشتا بەرهەڤ نینە"
+ },
+ {
+  "file": "public/guest.html",
+  "key": "error",
+  "en": "No connection, please try again",
+  "sorani": "پەیوەندی نەکرا، دووبارە هەوڵبدەرەوە",
+  "badini": "پەیوەندی چێنەبوو، دیسا هەول بدە"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "keyph",
+  "en": "Kitchen key",
+  "sorani": "کلیلی مەتبەخ",
+  "badini": "کلیلا متبەخێ"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "ok",
+  "en": "Sign in",
+  "sorani": "چوونەژوورەوە",
+  "badini": "چوونە ژوور"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "keyMissing",
+  "en": "Enter the kitchen key",
+  "sorani": "کلیلی مەتبەخ بنووسە",
+  "badini": "کلیلا متبەخێ بنڤیسە"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "keyInvalid",
+  "en": "The key is wrong or was changed",
+  "sorani": "کلیلەکە هەڵەیە یان گۆڕدراوە",
+  "badini": "کلیل خەلەتە یان هاتیە گوهۆڕین"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "notConfigured",
+  "en": "The server is not set up, tell the manager",
+  "sorani": "سێرڤەر ڕێکنەخراوە، بەڕێوەبەر ئاگادار بکە",
+  "badini": "سێرڤەر نەهاتیە ڕێکخستن، ڕێڤەبەری ئاگەهدار بکە"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "slowDown",
+  "en": "Too many attempts, wait a moment",
+  "sorani": "هەوڵی زۆر، کەمێک چاوەڕێ بکە",
+  "badini": "گەلەک هەول هاتنە دان، کێمەکێ خۆ بگرە"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "table",
+  "en": "Table",
+  "sorani": "مێزی",
+  "badini": "مێزا"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "min",
+  "en": "min",
+  "sorani": "خولەک",
+  "badini": "خولەک"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "new",
+  "en": "Start",
+  "sorani": "ئامادەکردن",
+  "badini": "بەرهەڤکرن"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "preparing",
+  "en": "Ready",
+  "sorani": "ئامادەیە",
+  "badini": "بەرهەڤە"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "ready",
+  "en": "Served",
+  "sorani": "پێشکەشکرا",
+  "badini": "هاتە پێشکێشکرن"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "stale",
+  "en": "No contact with the cashier: this list is old",
+  "sorani": "پەیوەندی لەگەڵ کاشێر نییە، لیستەکە کۆنە",
+  "badini": "پەیوەندی ب کاشێری نینە، لیست کەڤنە"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "off",
+  "en": "Offline",
+  "sorani": "پەیوەندی نییە",
+  "badini": "پەیوەندی نینە"
+ },
+ {
+  "file": "public/kds.html",
+  "key": "sent",
+  "en": "Sent",
+  "sorani": "نێردرا",
+  "badini": "هاتە فرێکرن"
+ }
+]

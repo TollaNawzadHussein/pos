@@ -1,0 +1,64 @@
+<!doctype html><html lang="ckb" dir="rtl" class="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Menu</title>
+<style>
+:root{--bg:#F6F4EF;--card:#fff;--ink:#22211f;--dim:#6d685f;--line:#e4dfd4;--accent:#0f766e;color-scheme:light}
+:root.dark{--bg:#141619;--card:#1b1e23;--ink:#eee9e0;--dim:#a39d92;--line:#2c3037;--accent:#2a9d8f;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Vazirmatn,Tahoma,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:12px 16px calc(150px + env(safe-area-inset-bottom))}
+button,input{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:4px 14px}input{width:100%}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}h1{font-size:22px;margin:4px 0}h2{font-size:18px;margin:24px 0 8px;scroll-margin-top:68px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:8px 0;border-bottom:1px solid var(--line)}nav button{white-space:nowrap;border-radius:99px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.top{display:flex;gap:12px}.top>div{flex:1}.pic{width:84px;height:84px;border-radius:10px;object-fit:cover;background:var(--bg);color:var(--dim);flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips button{border-radius:99px;font-size:14px}[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:700}
+.row{display:flex;gap:8px}.go{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700;white-space:nowrap}.dim{color:var(--dim);font-size:14px}
+.dock{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:3}
+.dock>div{max-width:488px;margin:auto}.sum{display:flex;justify-content:space-between;margin-bottom:6px}.dock .go{width:100%}
+footer{text-align:center;margin-top:28px;font-size:12px;color:var(--dim)}footer a{color:inherit}
+.cards{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}.cards article{margin:0;display:flex;flex-direction:column;justify-content:space-between}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1040px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+body,article,button,input,nav,.dock{transition:background-color .18s ease-out,color .18s ease-out,border-color .18s ease-out,transform .15s ease-out}
+button:active{transform:scale(.98)}@media(hover:hover){article:hover{border-color:var(--accent)}}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.tools{display:flex;gap:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><script>try{if(localStorage.getItem('menu-theme')==='light')document.documentElement.classList.remove('dark')}catch{}</script><main id="app"></main><div id="dock"></div>
+<script>
+const W={ckb:{light:'ڕووناک',dark:'تاریک',menu:'مینیو',cur:'د.ع',table:'ژمارەی مێز',code:'کۆدی مێز',open:'بینینی مینیو',add:'زیادکردن',call:'بانگکردنی کارمەند',note:'تێبینی',sold:'نەماوە',called:'کارمەند ئاگادار کرایەوە',ok:'نێردرا، چاوەڕێی پەسەندکردن بە',items:'بابەت',total:'کۆی گشتی پێش باج',send:'ناردن بۆ پەسەندکردنی کارمەند',before:'دوای پەسەندکردن ئامادە دەکرێت',remove:'لابردن',help:'کۆدی مێز لە کارمەند وەربگرە',retry:'دووبارە هەوڵبدەرەوە',badCode:'کۆدەکە هەڵەیە یان بەسەرچووە',slowDown:'کەمێک چاوەڕێ بکە',soldOut:'بابەتێک نەماوە',noTable:'ئەم مێزە نەدۆزرایەوە',notReady:'مینیو هێشتا ئامادە نییە',error:'پەیوەندی نەکرا، دووبارە هەوڵبدەرەوە'},
+bad:{light:'ڕۆن',dark:'تاری',menu:'مینیو',cur:'د.ع',table:'ژمارا مێزێ',code:'کۆدا مێزێ',open:'مینیوێ ببینە',add:'زێدەکرن',call:'گازی کارمەندی بکە',note:'تێبینی',sold:'نەمایە',called:'کارمەند هاتە ئاگەهدارکرن',ok:'هاتە فرێکرن، ل هیڤیا پەسەندکرنێ بە',items:'تشت',total:'کۆمێ گشتی بەری باجێ',send:'فرێکە بۆ پەسەندکرنا کارمەندی',before:'پشتی پەسەندکرنێ دهێتە بەرهەڤکرن',remove:'راکرن',help:'کۆدا مێزێ ژ کارمەندی وەربگرە',retry:'دیسا هەول بدە',badCode:'کۆد خەلەتە یان ب سەرڤە چوویە',slowDown:'کێمەکێ خۆ بگرە',soldOut:'تشتەک نەمایە',noTable:'ئەڤ مێزە نەهاتە دیتن',notReady:'مینیو هێشتا بەرهەڤ نینە',error:'پەیوەندی چێنەبوو، دیسا هەول بدە'},
+en:{light:'Light',dark:'Dark',menu:'Menu',cur:'IQD',table:'Table number',code:'Table code',open:'View menu',add:'Add',call:'Call staff',note:'Note',sold:'Sold out',called:'Staff have been told',ok:'Sent. Waiting for staff approval',items:'items',total:'Total before tax',send:'Submit for staff approval',before:'Prepared after staff approve it',remove:'Remove',help:'Ask staff for your table code',retry:'Try again',badCode:'Wrong or expired code',slowDown:'Please wait a moment',soldOut:'An item is sold out',noTable:'Table not found',notReady:'The menu is not ready yet',error:'No connection, please try again'}};
+const BAD={coffee:'قەهوە',dessert:'کرێپ و شرینی',meal:'خوارن',cold:'ڤەخوارنێن سار','less-bitter':'تەحلیا کێمتر','no-sugar':'بێ شەکر','extra-sauce':'سۆسێ زێدە'};
+const ART={coffee:'M14 26h30v12a12 12 0 0 1-12 12h-6a12 12 0 0 1-12-12zM44 30h4a6 6 0 0 1 0 12h-5M22 12v8M32 10v10',dessert:'M10 44l44-14v18H10zM10 44l26-22 18 8M36 14v8',meal:'M10 42h44M14 42a18 18 0 0 1 36 0M32 18v6',cold:'M18 16h28l-4 36H22zM20 28h24M36 16l6-10'};
+let theme='dark';try{if(localStorage.getItem('menu-theme')==='light')theme='light'}catch{}
+let lang='ckb',data,cart=[],total=0,msg='',busy=false,picked={},notes={};
+const q=new URLSearchParams(location.search),seg=location.pathname.split('/');
+let venue=seg[1]==='qr'?seg[2]:'',table=q.get('table')||(seg[1]==='qr'?seg[3]:''),token=q.get('token')||location.hash.slice(1)||(seg[1]==='t'&&seg[2])||'';
+const t=k=>W[lang][k]||W[lang].error,$=id=>document.getElementById(id);
+const nm=(x)=>lang==='en'?x.name.en:(lang==='bad'&&BAD[x.id])||x.name.ckb,num=n=>n.toLocaleString('en-US');
+function el(tag,props,...kids){const e=Object.assign(document.createElement(tag),props||{});e.append(...kids.filter(k=>k!=null&&k!==false));return e}
+async function api(path,extra){const r=await fetch('/api/guest/'+path,{method:'POST',body:JSON.stringify({table,venue,token,...extra})});const j=await r.json().catch(()=>({}));if(!r.ok)throw j.error||'error';return j}
+async function act(f){if(busy)return;busy=true;try{msg='';await f()}catch(e){msg=t(e);if(e==='badCode'||e==='noTable')data=null}busy=false;render()}
+const load=()=>act(async()=>{data=await api('menu')});
+const setCart=async next=>{total=next.length?(await api('quote',{lines:next})).total:0;cart=next};
+function fallback(c){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 64 64');s.setAttribute('class','pic');
+ s.innerHTML='<path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="'+(ART[c]||ART.meal)+'"/>';return s}
+function picture(m){if(!/^data:image\//.test(m.image||''))return fallback(m.categoryId);const i=el('img',{src:m.image,alt:'',className:'pic',loading:'lazy'});i.onerror=()=>i.replaceWith(fallback(m.categoryId));return i}
+function item(m){const sel=picked[m.id]||(picked[m.id]=new Set());
+ const head=el('div',{className:'top'},el('div',null,el('b',null,nm(m)),el('div',null,num(m.price)+' '+t('cur')),!m.inStock&&el('div',{className:'dim'},t('sold'))),picture(m));
+ if(!m.inStock)return el('article',null,head);
+ const chips=el('div',{className:'chips'},...data.modifiers.map(x=>el('button',{ariaPressed:String(sel.has(x.id)),onclick(){sel.has(x.id)?sel.delete(x.id):sel.add(x.id);this.ariaPressed=String(sel.has(x.id))}},nm(x)+(x.price?' +'+num(x.price):''))));
+ const note=el('input',{placeholder:t('note'),maxLength:80,value:notes[m.id]||'',oninput(){notes[m.id]=this.value}});
+ return el('article',null,head,chips,el('div',{className:'row'},note,el('button',{className:'go',onclick:()=>act(async()=>{await setCart([...cart,{itemId:m.id,qty:1,mods:[...sel],note:notes[m.id]||''}]);sel.clear();delete notes[m.id]})},t('add'))))}
+function render(){const root=document.documentElement;root.dir=lang==='en'?'ltr':'rtl';root.lang={ckb:'ckb',bad:'kmr-Arab',en:'en'}[lang];root.classList.toggle('dark',theme==='dark');
+ const app=$('app'),dock=$('dock');app.replaceChildren();dock.replaceChildren();
+ app.append(el('header',null,el('h1',null,data?.look?.name||t('menu')),el('div',{className:'tools'},el('button',{onclick:()=>{theme=theme==='dark'?'light':'dark';try{localStorage.setItem('menu-theme',theme)}catch{}render()}},t(theme==='dark'?'light':'dark')),el('button',{onclick:()=>{lang={ckb:'bad',bad:'en',en:'ckb'}[lang];render()}},{ckb:'بادینی',bad:'English',en:'سۆرانی'}[lang]))),el('p',{role:'status'},msg));
+ if(!data){const a=el('input',{placeholder:t('table'),value:table}),b=el('input',{placeholder:t('code'),value:token,inputMode:'numeric',maxLength:6});
+  app.append(el('p',{className:'dim'},t('help')),a,el('p'),b,el('p'),el('button',{className:'go',onclick:()=>{table=a.value.trim();token=b.value.trim();load()}},t(msg?'retry':'open')));return}
+ app.append(el('div',{className:'row'},el('span',{className:'dim'},t('table')+' '+(data.table??'')),el('button',{style:'margin-inline-start:auto',onclick:()=>act(async()=>{await api('call');msg=t('called')})},t('call'))));
+ const cats=data.categories.filter(c=>data.menu.some(m=>m.categoryId===c.id));
+ app.append(el('nav',null,...cats.map(c=>el('button',{onclick:()=>$('c-'+c.id).scrollIntoView({behavior:'smooth'})},nm(c)))));
+ cats.forEach(c=>app.append(el('h2',{id:'c-'+c.id},nm(c)),el('div',{className:'cards'},...data.menu.filter(m=>m.categoryId===c.id).map(item))));
+ cart.forEach((l,n)=>{const m=data.menu.find(x=>x.id===l.itemId);app.append(el('article',{className:'row'},el('span',{style:'flex:1'},m?nm(m):''),el('button',{onclick:()=>act(()=>setCart(cart.filter((_,i)=>i!==n)))},t('remove'))))});
+ if(data.look?.brand)app.append(el('footer',{dir:'ltr'},'Powered by ',el('a',{href:data.look.brand.url,target:'_blank',rel:'noreferrer'},data.look.brand.name)));
+ if(cart.length)dock.append(el('div',{className:'dock'},el('div',null,el('div',{className:'sum'},el('span',null,cart.length+' '+t('items')),el('b',null,num(total)+' '+t('cur'))),
+  el('button',{className:'go',onclick:()=>act(async()=>{await api('order',{lines:cart});cart=[];msg=t('ok');scrollTo(0,0)})},t('send')),el('div',{className:'dim'},t('before')))))}
+token?load():render();
+</script></html>

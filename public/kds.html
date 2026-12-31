@@ -1,0 +1,26 @@
+<!doctype html><html lang="ckb" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KDS</title>
+<style>body{margin:0;padding:12px;background:#141619;color:#eee9e0;font:18px Tahoma,sans-serif}button,input{font:inherit;min-height:48px;border-radius:10px;border:1px solid #444;background:#1b1e23;color:inherit;padding:6px 16px}
+#list{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}article{background:#1b1e23;border:2px solid #4A6A8A;border-radius:12px;padding:12px}.late{border-color:#B4553A}.ready{border-color:#6F8F72}
+h2{display:flex;justify-content:space-between;margin:0}.void{text-decoration:line-through;color:#d77}#warn{background:#B4553A;border-radius:8px;padding:8px}#warn:empty{display:none}</style>
+<header><button id="lang">English</button> <span id="warn" role="alert"></span></header><form id="login"><input id="key" type="password" autocomplete="off" dir="ltr"> <button id="ok"></button></form><div id="list"></div>
+<script>
+const W={ckb:{keyph:'کلیلی مەتبەخ',ok:'چوونەژوورەوە',keyMissing:'کلیلی مەتبەخ بنووسە',keyInvalid:'کلیلەکە هەڵەیە یان گۆڕدراوە',notConfigured:'سێرڤەر ڕێکنەخراوە، بەڕێوەبەر ئاگادار بکە',slowDown:'هەوڵی زۆر، کەمێک چاوەڕێ بکە',table:'مێزی',min:'خولەک',new:'ئامادەکردن',preparing:'ئامادەیە',ready:'پێشکەشکرا',stale:'پەیوەندی لەگەڵ کاشێر نییە، لیستەکە کۆنە',off:'پەیوەندی نییە',sent:'نێردرا'},
+bad:{keyph:'کلیلا متبەخێ',ok:'چوونە ژوور',keyMissing:'کلیلا متبەخێ بنڤیسە',keyInvalid:'کلیل خەلەتە یان هاتیە گوهۆڕین',notConfigured:'سێرڤەر نەهاتیە ڕێکخستن، ڕێڤەبەری ئاگەهدار بکە',slowDown:'گەلەک هەول هاتنە دان، کێمەکێ خۆ بگرە',table:'مێزا',min:'خولەک',new:'بەرهەڤکرن',preparing:'بەرهەڤە',ready:'هاتە پێشکێشکرن',stale:'پەیوەندی ب کاشێری نینە، لیست کەڤنە',off:'پەیوەندی نینە',sent:'هاتە فرێکرن'},
+en:{keyph:'Kitchen key',ok:'Sign in',keyMissing:'Enter the kitchen key',keyInvalid:'The key is wrong or was changed',notConfigured:'The server is not set up, tell the manager',slowDown:'Too many attempts, wait a moment',table:'Table',min:'min',new:'Start',preparing:'Ready',ready:'Served',stale:'No contact with the cashier: this list is old',off:'Offline',sent:'Sent'}};
+const NEXT={new:'preparingAt',preparing:'readyAt',ready:'servedAt'};let lang='ckb',data={tickets:[]},warn='',timer,sent=new Set();
+const $=id=>document.getElementById(id),t=k=>W[lang][k];let key='';try{key=localStorage.getItem('kds-key')||''}catch{}
+async function api(p,b){const r=await fetch('/api/kds/'+p,{method:'POST',headers:{'x-kds-key':key},body:JSON.stringify(b||{})});if(!r.ok)throw(await r.json().catch(()=>({}))).error||'off';return r.json()}
+async function poll(){clearTimeout(timer);if(document.hidden)return;if(!key){$('login').hidden=false;warn=warn||'keyMissing';return render()}
+ try{data=await api('poll');warn=data.age>150000?'stale':'';$('login').hidden=true}
+ catch(e){warn=W.en[e]?e:'off';if(warn==='keyInvalid'||warn==='keyMissing'){key='';try{localStorage.removeItem('kds-key')}catch{}data={tickets:[]};$('login').hidden=false;return render()}}
+ render();timer=setTimeout(poll,warn?30000:data.tickets.length?5000:12000)}
+function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
+function render(){$('warn').textContent=warn?t(warn):'';$('key').placeholder=t('keyph');$('ok').textContent=t('ok');$('list').replaceChildren(...data.tickets.map(k=>{const age=Math.floor((Date.now()-Date.parse(k.sentAt))/60000),a=el('article',null,k.stage==='ready'?'ready':age>=15?'late':''),h=el('h2');
+ h.append(el('span',t('table')+' '+k.table),el('span',age+' '+t('min')));a.append(h);for(const l of k.lines){a.append(el('p',l.qty+'× '+l.name+(l.extra?' ('+l.extra+')':''),l.voided?'void':''))}
+ const id=k.key+k.stage,b=el('button',t(sent.has(id)?'sent':k.stage));b.disabled=sent.has(id);b.onclick=async()=>{try{await api('advance',{ids:k.lines.map(l=>l.id),to:NEXT[k.stage]});sent.add(id);render()}catch{warn='off';render()}};a.append(b);return a}))}
+const NEXTLANG={ckb:'bad',bad:'en',en:'ckb'},LABEL={ckb:'بادینی',bad:'English',en:'سۆرانی'};
+function setLang(v){lang=W[v]?v:'ckb';$('lang').textContent=LABEL[lang];document.documentElement.dir=lang==='en'?'ltr':'rtl';document.documentElement.lang={ckb:'ckb',bad:'kmr-Arab',en:'en'}[lang];try{localStorage.setItem('kds-lang',lang)}catch{}render()}
+$('lang').onclick=()=>setLang(NEXTLANG[lang]);try{setLang(localStorage.getItem('kds-lang'))}catch{setLang('ckb')}
+$('login').onsubmit=e=>{e.preventDefault();key=$('key').value.trim();try{localStorage.setItem('kds-key',key)}catch{}poll()};
+document.addEventListener('visibilitychange',poll);$('login').hidden=!!key;poll();
+</script></html>
